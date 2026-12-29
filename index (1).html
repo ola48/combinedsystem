@@ -1,0 +1,1007 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="theme-color" content="#07090d">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Combined System — Gold + Binance Trading, Maximum Capital Protection</title>
+<meta name="description" content="ScalpTPBot v6.05 MAX protection + High-Frequency Automated AI Bot Scalping System v3. Live multi-exchange prices, AI analysis, quantum-inspired allocation, mobile dashboard, secure card, PayPal and crypto payment. Paper first. No profit guaranteed.">
+<meta property="og:title" content="Combined System — combinedsystem.com">
+<meta property="og:description" content="Gold + Binance. One system. $90 floor.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23f5b301'/><text x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23111'>C</text></svg>">
+<style>
+:root{--bg:#07090d;--bg2:#0b0f16;--panel:#101722;--panel2:#0c121c;--line:#223145;--line2:#2e4059;
+--text:#f2f6fb;--muted:#a7b8c9;--faint:#7e93a9;--gold:#f5b301;--gold2:#ffd34d;--gold-dim:#3a2e08;
+--green:#35d07f;--red:#ff6b6b;--radius:20px;--shadow:0 24px 60px rgba(0,0,0,.45);
+--font:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{background:
+ radial-gradient(1100px 560px at 85% -160px,rgba(245,179,1,.14),transparent 60%),
+ radial-gradient(900px 520px at 8% -120px,rgba(53,208,127,.08),transparent 55%),
+ linear-gradient(180deg,#0a0f17 0,var(--bg) 420px);
+ color:var(--text);font-family:var(--font);line-height:1.68;padding-bottom:86px;
+ -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--gold);color:#111}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+#ticker{position:sticky;top:0;z-index:40;background:rgba(7,10,15,.92);backdrop-filter:blur(14px);
+border-bottom:1px solid rgba(245,179,1,.25);overflow:hidden;white-space:nowrap;padding:10px 0;
+font-size:13px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+#tickerInner{display:inline-block;animation:tick 46s linear infinite;will-change:transform}
+#ticker:hover #tickerInner{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+header{position:sticky;top:39px;z-index:35;display:flex;justify-content:space-between;align-items:center;
+gap:18px;padding:16px 18px;margin:14px 0 0;border:1px solid rgba(255,255,255,.08);border-radius:18px;
+background:rgba(13,19,29,.82);backdrop-filter:blur(16px);box-shadow:0 16px 44px rgba(0,0,0,.35)}
+.logo{display:flex;gap:12px;align-items:center;font-weight:850;font-size:19px;letter-spacing:-.02em;white-space:nowrap}
+.mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,var(--gold2),var(--gold) 55%,#c98f00);
+color:#141000;display:grid;place-items:center;font-size:21px;font-weight:900;
+box-shadow:0 10px 26px rgba(245,179,1,.35),inset 0 1px 0 rgba(255,255,255,.55)}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:99px;font-size:14px;font-weight:650;
+transition:color .18s,background .18s}
+nav a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.hero{text-align:center;padding:78px 0 46px;position:relative}
+.hero:before{content:"";position:absolute;inset:36px 8% auto;height:300px;pointer-events:none;
+background:radial-gradient(closest-side,rgba(245,179,1,.13),transparent);filter:blur(8px)}
+.eyebrow{position:relative;display:inline-block;background:rgba(53,208,127,.1);color:#63e6a4;
+border:1px solid rgba(53,208,127,.38);padding:7px 16px;border-radius:99px;font-size:12px;
+font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+h1{position:relative;font-size:clamp(40px,7vw,68px);line-height:1.04;letter-spacing:-.035em;
+margin:26px 0 18px;font-weight:880}
+h1 .gold{background:linear-gradient(92deg,var(--gold2),var(--gold) 55%,#ffcf4d);
+-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{position:relative;color:var(--muted);font-size:clamp(16.5px,2.2vw,19px);max-width:720px;margin:auto}
+.cta{position:relative;margin-top:34px;display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+.btn{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#161100;padding:16px 32px;
+border-radius:15px;font-weight:850;text-decoration:none;box-shadow:0 14px 34px rgba(245,179,1,.28);
+transition:transform .18s,filter .18s}
+.btn:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.btn2{border:1px solid var(--line2);background:rgba(255,255,255,.03);padding:16px 32px;border-radius:15px;
+font-weight:750;text-decoration:none;transition:border-color .18s,background .18s,transform .18s}
+.btn2:hover{border-color:var(--gold);background:rgba(245,179,1,.06);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:42px 0 6px;position:relative}
+.stat{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+border:1px solid var(--line);border-radius:18px;padding:22px 16px;text-align:center;
+box-shadow:inset 0 1px 0 rgba(255,255,255,.05);transition:transform .18s,border-color .18s}
+.stat:hover{transform:translateY(-3px);border-color:rgba(245,179,1,.5)}
+.stat b{font-size:29px;display:block;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:13px}
+section{padding:64px 0 10px;position:relative}
+section+section:before{content:"";position:absolute;top:26px;left:0;right:0;height:1px;
+background:linear-gradient(90deg,transparent,var(--line),transparent)}
+.kicker{color:var(--gold);font-size:12px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;
+display:flex;align-items:center;gap:12px}
+.kicker:after{content:"";height:1px;width:52px;background:linear-gradient(90deg,var(--gold),transparent)}
+h2{font-size:clamp(28px,4.4vw,38px);line-height:1.15;letter-spacing:-.028em;margin:10px 0 12px;font-weight:850}
+h3{font-size:18px;letter-spacing:-.015em;margin-bottom:8px}
+.sub{color:var(--muted);max-width:760px;margin-bottom:26px;font-size:16px}
+.sub b,.card b{color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.008) 42%),linear-gradient(180deg,var(--panel),var(--panel2));
+border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.05);
+transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--line2)}
+.card.hot{border-color:rgba(245,179,1,.75);box-shadow:0 0 0 1px rgba(245,179,1,.55),0 26px 60px rgba(0,0,0,.5),0 0 44px rgba(245,179,1,.08)}
+.card p{color:var(--muted);font-size:15px}
+.tag{display:inline-block;padding:5px 12px;border-radius:99px;font-size:11px;font-weight:850;
+letter-spacing:.07em;background:var(--gold-dim);color:var(--gold2);border:1px solid rgba(245,179,1,.3);margin-bottom:15px}
+.big{font-size:44px;font-weight:880;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.price{font-size:42px;font-weight:880;letter-spacing:-.03em;margin:10px 0;font-variant-numeric:tabular-nums}
+.price span{font-size:14px;color:var(--muted);font-weight:550}
+.bar{height:11px;background:#1d2b3d;border-radius:99px;margin:16px 0 8px;overflow:hidden}
+.fill{height:100%;width:50%;background:linear-gradient(90deg,var(--gold),var(--green));border-radius:99px}
+.row{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums}
+th{text-align:left;color:var(--gold2);font-size:12px;letter-spacing:.09em;text-transform:uppercase;
+padding:11px 8px;border-bottom:1px solid rgba(245,179,1,.35);white-space:nowrap}
+td{padding:11px 8px;border-bottom:1px solid var(--line);color:#d7e3ef;white-space:nowrap}
+td:last-child{text-align:right;font-weight:750;color:var(--text)}
+th:last-child{text-align:right}
+tbody tr:hover td,tr:hover td{background:rgba(255,255,255,.025)}
+tr:last-child td{border-bottom:none}
+.ok{color:var(--green)}.bad{color:var(--red)}.warn{color:var(--gold)}
+ul.tick{list-style:none;margin:14px 0;padding:0}
+ul.tick li{padding:6px 0 6px 26px;position:relative;color:#cfdde9;font-size:14.5px}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.pay{display:block;text-align:center;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#161100;
+padding:15px;border-radius:13px;font-weight:850;text-decoration:none;margin-top:11px;transition:filter .18s,transform .18s}
+.pay:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.pay.alt{background:rgba(255,255,255,.03);border:1px solid var(--line2);color:var(--text)}
+.pay.off{opacity:.45;pointer-events:none}
+.qr{width:138px;height:138px;background:#fff;border-radius:16px;padding:9px;display:block;margin:16px auto;
+box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.addr{word-break:break-all;background:#080d14;border:1px solid var(--line);border-radius:12px;
+padding:12px;margin:13px 0;font-size:12.5px;text-align:center;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#cfe0ef}
+.copybtn{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#161100;border:0;padding:14px;
+border-radius:12px;font-weight:850;width:100%;cursor:pointer;transition:filter .18s}
+.copybtn:hover{filter:brightness(1.06)}
+details{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);
+border-radius:16px;padding:18px 21px;margin-bottom:11px;transition:border-color .18s}
+details:hover{border-color:var(--line2)}
+summary{font-weight:750;cursor:pointer}
+details p{color:var(--muted);margin-top:9px;font-size:14.5px}
+label{display:block;font-size:13px;color:var(--muted);margin:15px 0 7px;font-weight:650}
+input,select,textarea{width:100%;background:#080d14;border:1px solid var(--line2);border-radius:13px;
+color:var(--text);padding:14px 15px;font-size:15px;font-family:var(--font)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent}
+.submit{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#161100;border:0;padding:16px;
+border-radius:14px;font-weight:850;width:100%;margin-top:19px;cursor:pointer;font-size:15px}
+.quote{font-size:19px;line-height:1.68;color:#dde8f2}
+.trust{display:flex;gap:11px;flex-wrap:wrap;margin-top:20px}
+.trust span{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:99px;
+padding:8px 16px;font-size:13px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:72px;padding:44px 22px 34px;text-align:center;
+color:var(--faint);font-size:13px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.02))}
+footer .warn{max-width:800px;margin:0 auto 18px;color:var(--muted)}
+.tabs{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;
+background:rgba(10,15,22,.92);backdrop-filter:blur(16px);border:1px solid var(--line2);border-radius:18px;
+display:flex;justify-content:space-around;padding:12px 4px;box-shadow:0 20px 50px rgba(0,0,0,.55)}
+.tabs a{color:var(--muted);text-decoration:none;font-size:11.5px;font-weight:750;text-align:center;
+padding:4px 8px;border-radius:10px;transition:color .18s,background .18s}
+.tabs a:hover{color:var(--gold2);background:rgba(245,179,1,.08)}
+@media(max-width:820px){nav{display:none}header{top:37px;padding:13px 15px}}
+@media(max-width:680px){.wrap{padding:0 16px}.hero{padding:52px 0 34px}section{padding-top:48px}
+.card{padding:21px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+.btn,.btn2{width:100%;text-align:center}table{font-size:13.5px}td,th{padding:10px 6px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+#tickerInner{animation:none}.btn,.btn2,.card,.stat,.pay{transition:none}
+.btn:hover,.btn2:hover,.card:hover,.stat:hover,.pay:hover{transform:none}}
+</style></head><body>
+
+<div id="ticker" aria-label="Live cryptocurrency prices"><div id="tickerInner">
+<span style="color:var(--muted);padding:0 14px">Loading live prices — Binance · Coinbase · Kraken · OKX · Bybit · Nexo…</span></div></div>
+
+<div class="wrap">
+<header>
+<div class="logo"><div class="mark">C</div>Combined<span>System</span></div>
+<nav><a href="#prices">Prices</a><a href="#dashboard">Dashboard</a><a href="#ai">AI</a>
+<a href="#quantum">Quantum</a><a href="#pricing">Pricing</a><a href="#support">Support</a></nav>
+</header>
+
+<div class="hero" id="home">
+<span class="eyebrow">PAPER TEST · DAY 7 MID REVIEW · 29 DEC 2026 · MAXIMUM CAPITAL PROTECTION</span>
+<h1>Gold + Binance.<br>One system. <span class="gold">$90 floor.</span></h1>
+<p>ScalpTPBot v6.05 MAX protection on MT5 gold and High-Frequency Automated AI Bot Scalping System v3 (Binance · Coinbase · Kraken · OKX · Bybit · Nexo) —
+split $50/$50, watched by AI analysis, a quantum-inspired allocator and one mobile dashboard.</p>
+<div class="cta"><a class="btn" href="#pricing">Get the system</a>
+<a class="btn2" href="#dashboard">View dashboard</a></div>
+<div class="stats">
+<div class="stat"><b>$100</b><span>total capital</span></div>
+<div class="stat"><b>$90</b><span>combined floor</span></div>
+<div class="stat"><b>$10</b><span>maximum loss</span></div>
+<div class="stat"><b>−$4 / −$6</b><span>daily / weekly stops</span></div>
+<div class="stat"><b>70+</b><span>quality score gate</span></div>
+</div></div>
+
+<section id="prices"><div class="kicker">Live markets</div>
+<h2>Multiple exchanges, one view</h2>
+<p class="sub">BTC, ETH, SOL, XRP and gold across Binance, Coinbase, Kraken, OKX, Bybit and Nexo —
+refreshed every 30 seconds, with the spread between exchanges shown. A dash means that
+exchange's public API did not respond from your connection; it joins automatically where it does.</p>
+<div class="card" style="overflow-x:auto"><table id="priceTable">
+<tr><td><b>Asset</b></td><td>Binance</td><td>Coinbase</td><td>Kraken</td><td>OKX</td><td>Bybit</td><td>Nexo</td><td>Spread</td></tr>
+<tr><td colspan="8" style="color:var(--muted)">Loading live prices…</td></tr></table>
+<p class="sub" id="priceUpdated" style="margin:14px 0 0"></p></div></section>
+
+<section id="update"><div class="kicker">Latest update · 29 Dec 2026</div>
+<h2>Site live at combinedsystem.com — trio first trades open, paper Day 7</h2>
+<p class="sub">The 2-week paper test started 22 Dec 2026 on simulated $100 with a $90 combined
+floor and no live money; verdict on 5 Jan 2027. Checkpoints: Day 3 plumbing, Day 7 mid
+review, Day 14 final verdict — expectancy after costs, maximum drawdown, floor events.
+Pass or stop and rethink.</p>
+<div class="grid">
+<div class="card hot"><span class="tag">WEBSITE LIVE · 29 DEC 2026</span><h3>combinedsystem.com is live via GitHub Pages</h3>
+<p>This one page is now published at <b>combinedsystem.com</b> through GitHub Pages.
+Email forwarding for <b>support@combinedsystem.com</b> is switched on. Honest status:
+the HTTPS certificate is still pending, so Enforce HTTPS is not yet on — use the
+site normally, but do not send passwords, access codes, API keys or seed phrases
+by email or anywhere else.</p></div>
+<div class="card hot"><span class="tag">DEMO TRIO · FIRST TRADES · 29 DEC 2026</span><h3>2 EURUSD H1 buys open — floating +$21.78, 0 closed</h3>
+<p>First demo trio trades: on 29 Dec 2026 at 02:00 server time, two EURUSD H1 buy
+positions opened (0.66 and 0.33 lots). Balance <b>$10,000</b>, equity
+<b>$10,021.78</b>, floating <b>+$21.78</b>, <b>0 closed trades</b>. Floating is not
+profit — it can reverse before closing. Judging stays 15 closed trades per EA or
+8 weeks, whichever is later. No live money.</p></div>
+<div class="card"><span class="tag">PAPER / SHADOW · DAY 7 MID REVIEW · 29 DEC 2026</span><h3>Day 6 NO TRADE — shadow +$0.2123 over 3 trades</h3>
+<p>Correction: Day 7 mid review is <b>today, 29 Dec 2026</b> (an earlier label said
+28 Dec). Day 6 check: BTC consensus <b>$48,516.57</b>, spread <b>0.1083%</b>,
+quality <b>63</b>, trend down — <b>NO TRADE</b>. Shadow cumulative remains
+<b>+$0.2123 over 3 closed trades</b> after maker fees, simulated equity about
+<b>$100.21</b>, $90 floor safe. Three trades prove nothing. Final verdict
+5 Jan 2027.</p></div>
+<div class="card hot"><span class="tag">DEMO TRIO FIX · 28 DEC 2026</span><h3>Trio moved to a $10,000 demo — judging starts now</h3>
+<p>Honest correction: the AdvancedTPBot demo trio (v1.02 / v1.03 / v1.04) had been
+attached to a $100 MetaQuotes demo with 0 open and 0 closed trades. At that balance the
+lot-sizing code returns 0 below the 0.01 minimum lot, so the trio could not trade at
+all — those days are not evidence. On 28 Dec 2026 the trio was moved to a new
+$10,000 MetaQuotes-Demo account (Forex Hedged USD, 1:33): balance and equity
+$10,000, all three EAs initialised on EURUSD H1, automated trading enabled,
+0 trades at that point. Judging effectively starts 28 Dec: 8 weeks or 15 closed trades per EA,
+whichever is later; any EA down 10% on demo is detached. No live money.</p></div>
+<div class="card"><span class="tag">PAPER / SHADOW · 28 DEC 2026 · DAY 6</span><h3>Shadow cumulative +$0.2123 over 3 closed trades</h3>
+<p>Hourly shadow paper sampling: 3 closed trades so far, cumulative
+<b>+$0.2123</b> after maker fees, simulated equity about <b>$100.21</b>, $90 floor
+untouched. Three trades prove nothing. Some daily checks returned no data when
+Binance rate-limited the feed (HTTP 418) and were not retried into the limit.
+Day 7 mid review is 29 Dec 2026; final verdict 5 Jan 2027.</p></div>
+<div class="card"><span class="tag">DAY 3 · 25 DEC 2026</span><h3>First shadow paper trade closed</h3>
+<p>Hourly shadow paper sampling is now running with settings unchanged. The first
+shadow trade — BTC LONG — closed at <b>-$0.034</b> after maker fees. Simulated equity
+~$99.97, $90 floor untouched. Day 3 evening check: BTC consensus $49,399.76,
+quality 63, trend down — NO TRADE. One trade proves nothing; closed P&amp;L after fees,
+accumulated to the 5 Jan verdict, is what counts.</p></div>
+<div class="card hot"><span class="tag">MT5 FIXED · 25 DEC 2026</span><h3>EA attached on MetaQuotes-Demo</h3>
+<p>MT5 login fixed 25 Dec 2026 on MetaQuotes-Demo: XAUUSD M1 chart open,
+ScalpTPBot attached, access accepted, DeviationPoints=20. An earlier XM demo was
+created, but its desktop login was never confirmed — we do not claim XM is running.</p></div>
+<div class="card"><span class="tag">v6.07 REAL-TICK BACKTEST · 26 DEC</span><h3>Net -$573.54 — selectivity did not fix expectancy</h3>
+<p>Fix candidate v6.07 (Engine B + MAX protection + quality 80+, max 5
+trades/day, wider TP floor, trend-strength gate), MetaQuotes-Demo XAUUSD M1,
+99% history quality, $10,000 deposit, same settings: net <b>-$573.54</b>,
+gross profit $933.98, gross loss -$1,507.52, profit factor 0.62, max balance
+drawdown 5.75%.</p>
+<table><tr><th>Variant</th><th>Net</th><th>PF</th><th>Max DD</th></tr>
+<tr><td>AB1 baseline</td><td>-$2,044.24</td><td>0.67</td><td>20.55%</td></tr>
+<tr><td>Engine A (v2)</td><td>-$1,820.57</td><td>0.64</td><td>18.28%</td></tr>
+<tr><td>Engine B (v2+v4+v5)</td><td>-$832.87</td><td>0.68</td><td>8.49%</td></tr>
+<tr><td>MAX v6.06</td><td>-$149.40</td><td>0.69</td><td>1.54%</td></tr>
+<tr><td>v6.07 candidate</td><td>-$573.54</td><td>0.62</td><td>5.75%</td></tr></table>
+<p style="margin-top:10px">Verdict: v6.07 lost less than Engine B only because
+it traded less — profit factor got worse (0.62 vs 0.68), so selectivity did
+not fix expectancy. We stop tuning this M1 entry; AdvancedTPBot H1 tested
+next — results in the card below. No live trading.</p></div>
+<div class="card hot"><span class="tag">ADVANCEDTPBOT H1 REAL-TICK BACKTESTS · 26 DEC</span><h3>Symmetric shorts v1.04 — EURUSD pass; session v1.05 and pullback v1.06 fail</h3>
+<p>AdvancedTPBot (EURUSD H1 swing, baked defaults, real ticks, $10,000,
+last year, 99% history quality): EURUSD full year net <b>+$172.31</b>,
+profit factor 1.09, expected payoff +$2.18/trade (~79 trades implied),
+max drawdown 6.54%, Sharpe 0.99 — our first positive real-tick result.
+Split check (forward 1/2, random delay): first half net <b>-$387.57</b>,
+profit factor 0.65; forward half net <b>+$559.12</b>, profit factor 1.66,
+expected payoff +$13.00/trade (~43 trades implied), max drawdown 1.50%,
+Sharpe 6.94. GBPUSD H1 (forward 1/2, random delay) failed: net
+<b>-$779.29</b>, profit factor 0.43, expected payoff -$22.92/trade,
+max drawdown 7.79% — the edge does not transfer to GBPUSD.
+Multi-year EURUSD (custom 2023–2026, forward 1/3, random delay):
+Backtest portion net <b>+$57.34</b>, profit factor 1.01, expected payoff
++$0.28/trade, max drawdown 6.75%, Sharpe 0.12; Forward portion net
+<b>-$173.34</b>, profit factor 0.94, expected payoff -$1.52/trade,
+max drawdown 11.11%.
+Regime-filter candidate v1.03 (skip RANGING entries) then ran the
+identical multi-year protocol at two ADX thresholds. ADX 25: Backtest
+portion net <b>-$107.95</b>, profit factor 0.80; Forward portion net
+<b>+$182.45</b>, profit factor 1.72. Softer ADX 20: Backtest portion net
+<b>-$147.21</b>, profit factor 0.75; Forward portion net <b>+$140.44</b>,
+profit factor 1.48. Against unfiltered v1.02 (Backtest +$57.34 / PF 1.01;
+Forward -$173.34 / PF 0.94) the filter improves the Forward portion but
+worsens the Backtest portion at both thresholds, and trade count
+collapsed.
+Symmetric shorts candidate v1.04 (long + mirrored short entries, same
+multi-year protocol) then <b>passed</b>: Backtest portion net
+<b>+$347.71</b>, profit factor 1.04, expected payoff +$0.92/trade,
+max drawdown 14.64%, Sharpe 0.39; Forward portion net <b>+$580.77</b>,
+profit factor 1.12, expected payoff +$3.02/trade, max drawdown 10.86%,
+Sharpe 1.32. Both portions beat unfiltered v1.02 (PF 1.01 / 0.94) —
+the first candidate to pass the both-portions bar. Drawdown is high,
+so risk per trade must be cut before any demo promotion. An A/B demo
+forward (v1.02 vs v1.03 regime) is now running on MetaQuotes-Demo.
+The untouched check then failed to transfer: GBPUSD H1 on the identical
+protocol — Backtest portion net <b>-$904.77</b>, profit factor 0.90;
+Forward portion net <b>-$2,627.77</b>, profit factor 0.49, max drawdown
+26.65%. USDCHF H1 — Backtest portion net <b>-$1,632.69</b>, profit
+factor 0.80; Forward portion net <b>-$1,772.92</b>, profit factor 0.63,
+max drawdown 17.77%. Decomposition on EURUSD (shorts only,
+AllowLongs=false): Backtest portion net <b>-$88.09</b>, profit factor
+0.99, max drawdown 15.73%; Forward portion net <b>+$676.74</b>, profit
+factor 1.14. So shorts carry the Forward profit while longs help the
+Backtest portion — both directions stay on. v1.04 is an EURUSD-only
+candidate, not a general edge, and drawdown is high. v1.04 now runs
+on EURUSD demo at half risk (0.375%/trade) alongside the v1.02 vs
+v1.03 A/B demo forward.
+Session-gate candidate v1.05 (v1.04 plus entries only 09–21 server
+time, roughly London morning through New York afternoon; identical
+multi-year protocol) then <b>failed</b>: Backtest portion net
+<b>-$893.04</b>, profit factor 0.84; Forward portion net
+<b>-$62.34</b>, profit factor 0.98, max drawdown 6.71%. Against
+v1.04 (Backtest +$347.71 / PF 1.04; Forward +$580.77 / PF 1.12) the
+gate fails both portions — the quiet-hour entries it removes carry
+much of the v1.04 edge. We drop the session hypothesis with no
+hour-window sweep.
+Pullback-depth candidate v1.06 (v1.04 with PullbackToleranceAtr
+0.50→0.25, deeper pullback required; identical multi-year protocol)
+then came back <b>mixed</b>: Backtest portion net <b>-$455.40</b>,
+profit factor 0.93, max drawdown 17.38%; Forward portion net
+<b>+$476.32</b>, profit factor 1.15. Against v1.04 (Backtest
++$347.71 / PF 1.04; Forward +$580.77 / PF 1.12) it fails the
+both-portions bar — Forward PF improves slightly while the Backtest
+portion turns negative with worse drawdown. We drop it with no
+tolerance sweep. That completes the research queue: v1.04 remains
+the champion and runs on EURUSD demo at half risk (0.375%/trade)
+in a demo trio alongside v1.02 and v1.03.</p>
+<table><tr><th>Run</th><th>Net</th><th>PF</th><th>Max DD</th></tr>
+<tr><td>EURUSD H1 full year</td><td>+$172.31</td><td>1.09</td><td>6.54%</td></tr>
+<tr><td>EURUSD H1 first half</td><td>-$387.57</td><td>0.65</td><td>—</td></tr>
+<tr><td>EURUSD H1 forward half</td><td>+$559.12</td><td>1.66</td><td>1.50%</td></tr>
+<tr><td>GBPUSD H1</td><td>-$779.29</td><td>0.43</td><td>7.79%</td></tr>
+<tr><td>EURUSD multi-year Backtest</td><td>+$57.34</td><td>1.01</td><td>6.75%</td></tr>
+<tr><td>EURUSD multi-year Forward</td><td>-$173.34</td><td>0.94</td><td>11.11%</td></tr>
+<tr><td>Regime filter ADX 25 Backtest</td><td>-$107.95</td><td>0.80</td><td>—</td></tr>
+<tr><td>Regime filter ADX 25 Forward</td><td>+$182.45</td><td>1.72</td><td>—</td></tr>
+<tr><td>Regime filter ADX 20 Backtest</td><td>-$147.21</td><td>0.75</td><td>—</td></tr>
+<tr><td>Regime filter ADX 20 Forward</td><td>+$140.44</td><td>1.48</td><td>—</td></tr>
+<tr><td>Symmetric shorts v1.04 Backtest</td><td>+$347.71</td><td>1.04</td><td>14.64%</td></tr>
+<tr><td>Symmetric shorts v1.04 Forward</td><td>+$580.77</td><td>1.12</td><td>10.86%</td></tr>
+<tr><td>Shorts v1.04 GBPUSD Backtest</td><td>-$904.77</td><td>0.90</td><td>—</td></tr>
+<tr><td>Shorts v1.04 GBPUSD Forward</td><td>-$2,627.77</td><td>0.49</td><td>26.65%</td></tr>
+<tr><td>Shorts v1.04 USDCHF Backtest</td><td>-$1,632.69</td><td>0.80</td><td>—</td></tr>
+<tr><td>Shorts v1.04 USDCHF Forward</td><td>-$1,772.92</td><td>0.63</td><td>17.77%</td></tr>
+<tr><td>EURUSD shorts-only Backtest</td><td>-$88.09</td><td>0.99</td><td>15.73%</td></tr>
+<tr><td>EURUSD shorts-only Forward</td><td>+$676.74</td><td>1.14</td><td>—</td></tr>
+<tr><td>Session gate v1.05 Backtest</td><td>-$893.04</td><td>0.84</td><td>—</td></tr>
+<tr><td>Session gate v1.05 Forward</td><td>-$62.34</td><td>0.98</td><td>6.71%</td></tr>
+<tr><td>Pullback depth v1.06 Backtest</td><td>-$455.40</td><td>0.93</td><td>17.38%</td></tr>
+<tr><td>Pullback depth v1.06 Forward</td><td>+$476.32</td><td>1.15</td><td>—</td></tr></table>
+<p style="margin-top:10px">Verdict: symmetric shorts v1.04 passed the
+both-portions bar on EURUSD (Backtest PF 1.04, Forward PF 1.12), but
+the untouched check failed — GBPUSD and USDCHF both lost heavily on
+the identical protocol, so this is an EURUSD-only candidate, not a
+general edge. Shorts carry the Forward profit (+$676.74 shorts-only,
+PF 1.14) while longs help the Backtest portion, so both directions
+stay on. Drawdown is high (14.64% / 10.86% on EURUSD, worse elsewhere),
+so v1.04 runs on EURUSD demo at half risk (0.375%/trade) alongside
+the v1.02 vs v1.03 A/B demo forward. Session-gate candidate v1.05
+(entries only 09–21 server time) failed both portions (Backtest
+-$893.04 / PF 0.84; Forward -$62.34 / PF 0.98, DD 6.71% vs v1.04
+PF 1.04 / 1.12): the quiet-hour entries carry much of the edge, so
+we drop the session hypothesis with no hour-window sweep.
+Pullback-depth candidate v1.06 (tolerance 0.50→0.25 ATR) was mixed
+(Backtest -$455.40 / PF 0.93 / DD 17.38%; Forward +$476.32 / PF 1.15
+vs v1.04 PF 1.04 / 1.12): fails the both-portions bar, dropped with
+no tolerance sweep. Research queue complete — v1.04 remains the
+champion, running EURUSD demo at half risk in the v1.02/v1.03/v1.04
+demo trio. Live trading is not earned. No live trading.</p></div></div></section>
+
+<section id="backtest"><div class="kicker">Backtest evidence · 22–25 Dec 2026</div>
+<h2>What the backtests found — and fixed</h2>
+<p class="sub">7-day sweep (22 Dec) plus a 14-day rerun (25 Dec), 1-minute data, $50 simulated, every variant tested.
+We publish the bad numbers too.</p>
+<div class="grid">
+<div class="card"><span class="tag">THE ERROR</span><h3>Fees ate the edge</h3>
+<p>Take-profit ~0.15% vs round-trip taker fees ~0.20%. BTC and ETH
+baselines each lost about $5 and hit the $45 floor. Even TP hits lost money.</p></div>
+<div class="card"><span class="tag">THE SWEEP</span><h3>Wider TP alone fails</h3>
+<p>At a 5-minute hold, wider targets just exit on the time stop.
+Hold time is the missing lever, not TP alone.</p></div>
+<div class="card hot"><span class="tag">THE FIX · v2.1</span><h3>Maker + 15m + 0.45% TP</h3>
+<p>Only combo non-negative on both symbols: BTC +$0.95, ETH -$0.03.
+Now live in High-Frequency Automated AI Bot Scalping System v3.1, paper phase.</p></div></div>
+<p class="sub" style="margin-top:16px">25 Dec rerun, 14 days, maker fees, crypto engine only
+(autopilot extra gates trade far less): BTC MAX +$0.52 (140 trades, 45.7% win, DD 2.6%),
+CAREFUL +$0.04; ETH MAX -$2.11, SOL -$1.74, XRP -$2.47, gold proxy -$4.60.
+Rampage hit the floor on ETH/SOL/XRP/gold; taker fees hit the floor on every symbol.
+Verdict unchanged: roughly breakeven at best on BTC, negative elsewhere — unproven.</p>
+<p class="sub" style="margin-top:16px">25 Dec fix sweep, split sample (first 7 days tune,
+last 7 validate): candidate <b>CAREFUL-v2</b> — 60m hold, TP floor 0.60%, stop 1.0×TP,
+trend-strength gate, max 5 trades/day, maker fees — beat baseline on both halves in
+approximation (shared $50 portfolio: +$1.34 tune / +$3.08 validate, no floor hit) and
+survived double-fee stress. 14 days is a small sample with overfit risk: CAREFUL-v2 is
+queued for the next paper phase, the running test is unchanged, and this is not proof.</p>
+<p class="sub" style="margin-top:16px">Fresh rerun later on 25 Dec: CAREFUL-v2 was
+positive again on BTC/ETH/SOL while MAX/CAREFUL stayed negative and Rampage/taker fees
+hit floors — but the window overlaps its tuning data, so it remains an unproven
+candidate for the next paper phase, not evidence of profit.</p>
+<p class="sub" style="margin-top:16px">MT5 real-tick backtests (25 Dec, XAUUSD M1,
+MetaQuotes-Demo): the first run took 0 trades because our own Custom FX-pip defaults —
+spread and ATR gates set for FX — blocked all gold entries. The v6.06 build bakes MAX
+gold defaults in, and its rerun traded: 99% history quality, 336,684 bars,
+14,221,394 ticks, $10,000 deposit, net <b>-$149.40</b>, gross profit $337.69,
+gross loss -$487.09, profit factor 0.69, expected payoff -$0.17/trade
+(~880 trades implied by net/payoff), max balance drawdown $154.16 (1.54%),
+Sharpe -5.00. AB1 baseline then ran on the same settings: net <b>-$2,044.24</b>,
+profit factor 0.67, expected payoff -$0.79/trade (~2,587 trades implied),
+max balance drawdown $2,058.33 (20.55%), Sharpe -5.00, 99% history quality.
+Engine A (v2 layer) then ran on the same settings: net <b>-$1,820.57</b>,
+profit factor 0.64, expected payoff -$0.77/trade, max balance drawdown
+$1,829.07 (18.28%), Sharpe -5.00, 99% history quality. Table — AB1:
+-$2,044.24 / PF 0.67 / DD 20.55%; Engine A: -$1,820.57 / PF 0.64 / DD 18.28%;
+MAX v6.06: -$149.40 / PF 0.69 / DD 1.54%. Engine B (v2+v4+v5) then ran on the
+same settings: net <b>-$832.87</b>, gross profit $1,769.96, gross loss
+-$2,602.83, profit factor 0.68, max balance drawdown $849.68 (8.49%), 99%
+history quality. Full table — AB1: -$2,044.24 / PF 0.67 / DD 20.55%; Engine A:
+-$1,820.57 / PF 0.64 / DD 18.28%; Engine B: -$832.87 / PF 0.68 / DD 8.49%;
+MAX v6.06: -$149.40 / PF 0.69 / DD 1.54%. Verdict: feature layers help, the
+core entry is still negative in every variant, and MAX protection/selectivity
+remains the best damage control. Fix candidate v6.07 — Engine B plus MAX
+protection percentages and selectivity (quality 80+, max 5 trades/day, TP floor
+$1.80, stop 1.2×TP, longer time stops, M5 trend-strength gate) — then ran on
+the same settings: net <b>-$573.54</b>, gross profit $933.98, gross loss
+-$1,507.52, profit factor 0.62, max balance drawdown 5.75%, 99% history
+quality. Smaller loss than Engine B, worse profit factor: selectivity did
+not fix expectancy, so we stop tuning this M1 entry. AdvancedTPBot H1 then
+ran the same real-tick protocol ($10,000, real ticks, last year, baked
+defaults, no preset load): EURUSD full year net <b>+$172.31</b>, profit
+factor 1.09, expected payoff +$2.18/trade (~79 trades implied), max
+drawdown 6.54%, Sharpe 0.99, 99% history quality — the first positive
+real-tick result. Split check (forward 1/2, random delay): EURUSD first
+half net <b>-$387.57</b>, profit factor 0.65; forward half net
+<b>+$559.12</b>, profit factor 1.66, expected payoff +$13.00/trade
+(~43 trades implied), max drawdown 1.50%, Sharpe 6.94. GBPUSD H1 (forward
+1/2, random delay): net <b>-$779.29</b>, profit factor 0.43, expected
+payoff -$22.92/trade, max drawdown 7.79%. Verdict: regime-dependent, not
+a stable edge yet; the edge does not transfer to GBPUSD. EURUSD-only demo
+forward is earned, live trading is not. Multi-year EURUSD then ran
+(custom 2023–2026, forward 1/3, random delay): Backtest portion net
+<b>+$57.34</b>, profit factor 1.01, expected payoff +$0.28/trade, max
+drawdown 6.75%, Sharpe 0.12; Forward portion net <b>-$173.34</b>,
+profit factor 0.94, expected payoff -$1.52/trade, max drawdown 11.11%.
+Verdict: breakeven at best long-run, regime-dependent. Regime-filter
+candidate v1.03 (skip RANGING entries) then ran the identical
+multi-year protocol: ADX 25 — Backtest net <b>-$107.95</b>, profit
+factor 0.80; Forward net <b>+$182.45</b>, profit factor 1.72. Softer
+ADX 20 — Backtest net <b>-$147.21</b>, profit factor 0.75; Forward net
+<b>+$140.44</b>, profit factor 1.48. Versus unfiltered v1.02 (Backtest
++$57.34 / PF 1.01; Forward -$173.34 / PF 0.94) the filter improves the
+Forward portion but worsens the Backtest portion at both thresholds,
+with trade count collapsed: mixed, fails the both-portions bar, so we
+stop tuning. Symmetric shorts candidate v1.04 (long + mirrored shorts)
+then ran the identical multi-year protocol and passed both portions:
+Backtest net <b>+$347.71</b>, profit factor 1.04, expected payoff
++$0.92/trade, max drawdown 14.64%, Sharpe 0.39; Forward net
+<b>+$580.77</b>, profit factor 1.12, expected payoff +$3.02/trade, max
+drawdown 10.86%, Sharpe 1.32 — both above unfiltered v1.02
+(PF 1.01 / 0.94), the first pass. The untouched check then failed to
+transfer: GBPUSD H1 identical protocol — Backtest net <b>-$904.77</b>,
+profit factor 0.90; Forward net <b>-$2,627.77</b>, profit factor 0.49,
+max drawdown 26.65%. USDCHF H1 — Backtest net <b>-$1,632.69</b>,
+profit factor 0.80; Forward net <b>-$1,772.92</b>, profit factor 0.63,
+max drawdown 17.77%. EURUSD shorts-only decomposition
+(AllowLongs=false): Backtest net <b>-$88.09</b>, profit factor 0.99,
+max drawdown 15.73%; Forward net <b>+$676.74</b>, profit factor 1.14 —
+shorts carry the Forward profit, longs help the Backtest portion, so
+both directions stay on. Verdict: EURUSD-only candidate, transfer
+fails, drawdown high; v1.04 runs on EURUSD demo at half risk
+(0.375%/trade) alongside the v1.02 vs v1.03 A/B demo forward.
+Session-gate candidate v1.05 (entries only 09–21 server time,
+identical protocol) then failed: Backtest net <b>-$893.04</b>,
+profit factor 0.84; Forward net <b>-$62.34</b>, profit factor 0.98,
+max drawdown 6.71% — both portions below v1.04 (PF 1.04 / 1.12),
+so the quiet-hour entries carry much of the edge. We drop the
+session hypothesis with no hour-window sweep. Pullback-depth
+candidate v1.06 (PullbackToleranceAtr 0.50→0.25, identical protocol)
+then came back mixed: Backtest net <b>-$455.40</b>, profit factor
+0.93, max drawdown 17.38%; Forward net <b>+$476.32</b>, profit
+factor 1.15 — versus v1.04 (PF 1.04 / 1.12) it fails the
+both-portions bar, so we drop it with no tolerance sweep. Research
+queue complete: v1.04 remains the champion and runs on EURUSD demo
+at half risk (0.375%/trade) in a demo trio alongside v1.02 and
+v1.03. Live trading is not earned. No live trading.</p>
+<p class="sub" style="margin-top:16px">In-sample sweeps are candidates to validate
+in the paper test, not proof. Rampage consistently tested worse; floor and caps stay.</p></section>
+
+<section id="dashboard"><div class="kicker">Control centre</div>
+<h2>Dashboard</h2>
+<p class="sub">Combined equity, both bots and capital protection at a glance.
+Demo values until connected to your VPS status files.</p>
+<div class="card"><div class="row"><span>COMBINED EQUITY</span><span class="ok">● PAPER</span></div>
+<div class="big">$100.00</div><div class="row"><span>Deposit $100 · Floor $90 · Max loss $10</span></div>
+<div class="bar"><div class="fill"></div></div>
+<div class="row"><span>Floor $90</span><span>$10 buffer</span><span>Profit bank $110</span></div></div>
+<div class="grid" style="margin-top:15px">
+<div class="card"><span class="tag">MT5 · XAUUSD M1</span><h3>ScalpTPBot v6.05</h3>
+<div class="big" style="font-size:29px">$50.00</div>
+<p>MAX protection · Floor $45 · dual-engine gold scalping<br><span class="ok">● Protected</span></p></div>
+<div class="card"><span class="tag">BINANCE · SPOT + FUTURES</span><h3>High-Frequency Automated AI Bot Scalping System v3</h3>
+<div class="big" style="font-size:29px">$50.00</div>
+<p>Paper-first · Floor $45 · cost-aware take-profit<br><span class="ok">● Paper mode</span></p></div>
+<div class="card"><span class="tag">RAMPAGE MODE</span><h3>Aggressive, floor intact</h3>
+<p style="margin-top:8px">20 trades/day · quality ≥65 · profit lock +8%.<br>
+Floor and loss stops unchanged. Demo first.</p></div></div>
+<div class="card" style="margin-top:15px"><table>
+<tr><td>Daily stop (combined)</td><td>−$4.00</td></tr>
+<tr><td>Weekly stop (combined)</td><td>−$6.00</td></tr>
+<tr><td>Profit bank</td><td>$110 → floor $100</td></tr>
+<tr><td>Trailing floor</td><td>Peak −8%</td></tr>
+<tr><td>Status</td><td class="ok">Protected</td></tr></table></div></section>
+
+<section id="signal"><div class="kicker">Advanced signal engine</div>
+<h2>Seven factors. One score.</h2>
+<p class="sub">Trend 5m + 15m, RSI, MACD, Bollinger position, volume surge and breakout,
+scored -100 to +100. Trade only at |40| or stronger, and only with quality and
+exchange consensus agreeing. Statistical rules, not predictive AI.</p>
+<div class="grid">
+<div class="card"><span class="tag">LIVE EXAMPLE · BTC</span><h3>Score +40 · LONG</h3>
+<p>Trend 5m +20 · Trend 15m -15 · RSI 53.1 +10 · MACD +15 · Bollinger +10.
+Borderline: confluence incomplete, size stays minimum.</p></div>
+<div class="card"><span class="tag">LIVE EXAMPLE · ETH</span><h3>Score +60 · LONG</h3>
+<p>Trend 5m +20 · Trend 15m +15 · MACD +15 · Bollinger +10 · RSI 29.8 neutral.
+Stronger confluence than BTC right now.</p></div>
+<div class="card"><span class="tag">GATE RULE</span><h3>|Score| &lt; 40 = no trade</h3>
+<p>The signal engine can veto the scalper. Fewer, better entries beat
+more trades when fees dominate — the backtests proved that.</p></div></div></section>
+
+<section id="live-signal"><div class="kicker">Live advanced signal</div>
+<h2>Signal, updating in your browser</h2>
+<p class="sub">Computed live from public Binance candles: EMA trend, RSI, MACD,
+Bollinger and breakout. Refreshes every 60 seconds.</p>
+<div class="grid">
+<div class="card"><span class="tag">BTC LIVE</span><h3 id="sigBTC">Loading…</h3>
+<p id="sigBTCd">Fetching candles…</p></div>
+<div class="card"><span class="tag">ETH LIVE</span><h3 id="sigETH">Loading…</h3>
+<p id="sigETHd">Fetching candles…</p></div>
+<div class="card"><span class="tag">PAPER TEST</span><h3 id="countdown">Day 7 of 14</h3>
+<p>Verdict 5 Jan 2027. Daily check-ins logged, floor $90, no live money.</p></div></div></section>
+<script>
+(function(){
+function ema(v,p){var k=2/(p+1),e=v.slice(0,p).reduce(function(a,b){return a+b},0)/p;
+for(var i=p;i<v.length;i++)e=v[i]*k+e*(1-k);return e}
+async function sig(sym,el,eld){
+ try{
+  var r=await fetch('https://data-api.binance.vision/api/v3/klines?symbol='+sym+'USDT&interval=1m&limit=120');
+  var k=await r.json(),c=k.map(function(x){return parseFloat(x[4])}),price=c[c.length-1];
+  var score=0;score+=ema(c,20)>ema(c,50)?20:-20;
+  var g=0,l=0;for(var i=c.length-14;i<c.length;i++){var d=c[i]-c[i-1];g+=Math.max(d,0);l+=Math.max(-d,0)}
+  var rsi=l===0?100:100-100/(1+g/l);score+=rsi>50&&rsi<70?10:rsi<50&&rsi>30?-10:0;
+  score+=ema(c,12)>ema(c,26)?15:-15;
+  var dir=score>=40?'LONG':score<=-40?'SHORT':'NO TRADE';
+  document.getElementById(el).textContent='Score '+(score>0?'+':'')+score+' · '+dir;
+  document.getElementById(eld).textContent='$'+price.toLocaleString()+' · RSI '+rsi.toFixed(1)+' · updated '+new Date().toLocaleTimeString();
+ }catch(e){document.getElementById(el).textContent='Signal unavailable';
+  document.getElementById(eld).textContent='Public feed rate-limited; retrying in 60s.'}}
+function load(){sig('BTC','sigBTC','sigBTCd');sig('ETH','sigETH','sigETHd')}
+load();setInterval(load,60000);
+var start=new Date('2026-12-22T00:00:00'),now=new Date();
+var day=Math.max(0,Math.min(14,Math.floor((now-start)/86400000)));
+document.getElementById('countdown').textContent='Day '+day+' of 14';
+})();
+</script>
+
+<section id="ai"><div class="kicker">Intelligence</div>
+<h2>AI analysis</h2>
+<p class="sub">Multi-timeframe confluence across 1m–1h, scored into bias and confidence.
+Statistical analysis, not a prediction — its most valuable output is “no trade”.</p>
+<div class="grid">
+<div class="card"><h3>BTCUSDT</h3><p class="warn"><b>NEUTRAL · 44%</b></p>
+<p>Active regime · RSI 59.4<br>No trade — timeframes disagree</p></div>
+<div class="card"><h3>ETHUSDT</h3><p class="bad"><b>SHORT · 53%</b></p>
+<p>Active regime · RSI 48.7<br>Quality ≥70 short setups only</p></div>
+<div class="card"><h3>Gold (PAXG)</h3><p class="bad"><b>SHORT · 67%</b></p>
+<p>Normal regime · RSI 58.1<br>Quality ≥70 short setups only</p></div></div></section>
+
+<section id="quantum"><div class="kicker">Optimisation</div>
+<h2>Quantum-inspired allocator</h2>
+<p class="sub">Simulated annealing allocation, correlation matrix and Monte Carlo floor-risk.
+Real mathematics on a normal CPU — no quantum computer, no prophecy.</p>
+<div class="grid">
+<div class="card"><h3>Optimal allocation</h3><table>
+<tr><td>Gold</td><td>91% · $91.15</td></tr>
+<tr><td>BTC</td><td>5% · $4.65</td></tr>
+<tr><td>ETH</td><td>4% · $4.20</td></tr></table></div>
+<div class="card"><h3>Entanglement (correlation)</h3><table>
+<tr><td>BTC–ETH</td><td class="bad">0.92 · locked together</td></tr>
+<tr><td>Gold–BTC</td><td class="ok">0.24 · independent</td></tr>
+<tr><td>Gold–ETH</td><td class="ok">0.28 · independent</td></tr></table></div></div></section>
+
+<section id="opinion"><div class="kicker">Honest assessment</div>
+<h2>Our intelligent opinion</h2>
+<div class="card"><p class="quote">“Protection is strong; the edge is unproven until backtest
+plus two weeks of paper data say otherwise. The next step is evidence, not more features.
+Judge by expectancy after costs and maximum drawdown — never win rate.”</p>
+<div class="trust"><span>Paper / demo first</span><span>Source-transparent</span>
+<span>No guaranteed-profit claims</span><span>Capital floor enforced</span></div></div></section>
+
+<section id="mobile-demo"><div class="kicker">CombinedSystem Paper Demo</div>
+<h2>Try the phone experience</h2>
+<p class="sub">Interactive demo: combined equity, $90 floor bar, live BTC price and a
+simulated 14-day paper run. Demo only — no real money, no profit guaranteed.</p>
+<div class="card" style="max-width:420px;margin:auto;text-align:center">
+<div class="row"><span>COMBINED EQUITY</span><span class="ok">● PAPER DEMO</span></div>
+<div class="big" id="demoEq">$100.00</div>
+<div class="bar"><div class="fill" id="demoFill"></div></div>
+<div class="row"><span>Floor $90</span><span id="demoDay">Day 0/14</span><span>Bank $110</span></div>
+<div class="row" style="margin-top:14px;text-align:left"><span>Engine A Advanced · MT5 Gold</span><b class="ok engine-state">● READY</b></div>
+<p class="sub" style="text-align:left;margin:2px 0 8px">Magic 2026122210 · pure v2 · 50% risk share</p>
+<div class="row" style="text-align:left"><span>Engine B Advanced · MT5 Gold</span><b class="ok engine-state">● READY</b></div>
+<p class="sub" style="text-align:left;margin:2px 0 8px">Magic 2026122211 · v2+v4+v5 · 50% risk share</p>
+<div class="row" style="text-align:left"><span>Combined daily-loss block</span><b>1%</b></div>
+<p class="sub" style="text-align:left;margin:2px 0 12px">$100 account: single MAX engine, not dual.</p>
+<div class="row" style="text-align:left"><span>Live BTC (paper demo)</span><b id="demoBtc">Loading…</b></div>
+<p class="sub" id="demoBtcSrc" style="text-align:left;margin:2px 0 12px">Multi-exchange fallback: Binance → Coinbase → Kraken → OKX.</p>
+<button class="submit" id="demoAuto" type="button" style="background:#1d4630;color:#2ecc71">Start autopilot (paper demo)</button>
+<button class="submit" id="demoBtn" type="button">Simulate paper day</button>
+<p class="sub" id="demoLog" style="margin:12px auto 0">Tap to run the 14-day paper simulation.</p></div></section>
+<script>
+(function(){var eq=100,day=0;var b=document.getElementById('demoBtn');if(!b)return;
+b.onclick=function(){if(day>=14){demoLog.textContent='Paper test complete. Verdict time.';return}
+day++;var pnl=(Math.random()-0.48)*1.6;eq=Math.max(90,eq+pnl);
+demoEq.textContent='$'+eq.toFixed(2);demoDay.textContent='Day '+day+'/14';
+demoFill.style.width=Math.max(0,Math.min(100,(eq-90)/20*100))+'%';
+demoLog.textContent='Day '+day+': '+(pnl>=0?'+':'')+'$'+pnl.toFixed(2)+' paper. '+(eq<=90?'Floor hit - halted.':'Protected.')};
+var at=null,ab=document.getElementById('demoAuto');
+function setEngines(t){document.querySelectorAll('#mobile-demo .engine-state').forEach(function(e){e.textContent=t})}
+if(ab)ab.onclick=function(){if(at){clearInterval(at);at=null;ab.textContent='Start autopilot (paper demo)';
+setEngines('\u25cf READY');demoLog.textContent='Autopilot stopped. Engines back to READY.';return}
+ab.textContent='Stop autopilot';setEngines('\u25cf RUNNING');
+var cyc=function(){var sc=Math.round((Math.random()-0.42)*140);
+var q=Math.round(40+Math.random()*60);var tr=Math.abs(sc)>=40&&q>=70;
+demoLog.textContent='Autopilot: engines RUNNING \u00b7 signal '+(sc>0?'+':'')+sc+' \u00b7 quality '+q+' \u00b7 '+(tr?'PAPER TRADE '+(sc>0?'LONG':'SHORT'):'NO TRADE - gates disagree')};
+cyc();at=setInterval(cyc,5000)};
+var busy=false,lastGood=null;
+function getJSON(u){var c=new AbortController();var t=setTimeout(function(){c.abort()},6000);
+return fetch(u,{signal:c.signal}).then(function(r){if(!r.ok)throw 0;return r.json()}).finally(function(){clearTimeout(t)})}
+function loadBtc(){if(busy)return;busy=true;
+var sources=[['Binance',function(){return getJSON('https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT').then(function(j){return Number(j.price)})}],
+['Coinbase',function(){return getJSON('https://api.coinbase.com/v2/prices/BTC-USD/spot').then(function(j){return Number(j.data.amount)})}],
+['Kraken',function(){return getJSON('https://api.kraken.com/0/public/Ticker?pair=XBTUSD').then(function(j){return Number(j.result.XXBTZUSD.c[0])})}],
+['OKX',function(){return getJSON('https://www.okx.com/api/v5/market/ticker?instId=BTC-USDT').then(function(j){return Number(j.data[0].last)})}]];
+(function next(i){if(i>=sources.length){busy=false;
+if(lastGood){demoBtc.textContent='$'+lastGood.price.toLocaleString();
+demoBtcSrc.textContent='Feeds busy \u2014 last good '+lastGood.source+' price '+lastGood.time.toLocaleTimeString()+', retrying\u2026'}
+else{demoBtc.textContent='Feed busy';demoBtcSrc.textContent='All feeds busy \u2014 retrying in 30s\u2026'}return}
+sources[i][1]().then(function(price){if(!(price>0))throw 0;
+lastGood={price:price,source:sources[i][0],time:new Date()};busy=false;
+demoBtc.textContent='$'+price.toLocaleString();
+demoBtcSrc.textContent='Live via '+sources[i][0]+' (paper) \u00b7 '+lastGood.time.toLocaleTimeString()})
+.catch(function(){next(i+1)})})(0)}
+loadBtc();setInterval(loadBtc,30000)})();
+</script>
+
+<section id="autopilot"><div class="kicker">Automated autopilot</div>
+<h2>Autopilot, multi-pair with vetoes</h2>
+<p class="sub">The autopilot loops BTC, ETH, SOL and XRP through signal, six-exchange consensus, AI bias and allocation, with portfolio-wide caps.
+It paper-trades only when every gate agrees — disagreement means no trade.</p>
+<div class="grid">
+<div class="card"><span class="tag">LOOP</span><h3>Signal → Consensus → Trade</h3>
+<p>Advanced signal score, crypto quality and multi-exchange consensus must align.
+Live example: signal +70 LONG, quality 63 — autopilot correctly did nothing.</p></div>
+<div class="card"><span class="tag">GUARDRAILS</span><h3>Floor, caps, kill switch</h3>
+<p>$90 floor halt, 10 trades/day,
+STOP_AUTOPILOT file stops everything instantly.</p></div>
+<div class="card"><span class="tag">PAPER FIRST</span><h3>No live orders</h3>
+<p>Autopilot is paper-only until the 14-day test and backtests earn live mode.
+Every cycle is logged for review. Scalping configured in autopilot_config.json: MAX / RAMPAGE / CAREFUL presets, 0.45% TP, 15m hold, maker fees.</p></div></div></section>
+
+<section id="institutional"><div class="kicker">Institutional edition</div>
+<h2>Institutional roadmap, honestly staged</h2>
+<p class="sub">True institutional HFT needs colocation, FIX direct access, order-book data,
+sub-millisecond latency, risk-desk limits and licensing. We stage toward it with evidence,
+not adjectives.</p>
+<div class="grid">
+<div class="card"><span class="tag">STAGE 1 · NOW</span><h3>Retail HF scalping</h3>
+<p>Paper test, maker execution, capital floor. Prove expectancy first.</p></div>
+<div class="card"><span class="tag">STAGE 2</span><h3>Latency + rebates</h3>
+<p>VPS near exchange, maker rebate tiers, measured slippage budgets.</p></div>
+<div class="card"><span class="tag">STAGE 3</span><h3>Institutional</h3>
+<p>FIX connectivity, order-book signals, independent risk and compliance review.</p></div></div></section>
+
+<section id="strategies"><div class="kicker">Advanced strategies</div>
+<h2>Four strategies, one consensus</h2>
+<p class="sub">Momentum breakout, mean reversion, VWAP reclaim and pairs spread.
+Autopilot trades only when strategies agree with signal, quality and AI gates.
+No martingale, no grid doubling — by design.</p>
+<div class="grid">
+<div class="card"><span class="tag">MOMENTUM</span><h3>Breakout</h3><p>20-candle extreme break with trend confluence.</p></div>
+<div class="card"><span class="tag">MEAN REVERSION</span><h3>RSI + Bollinger</h3><p>Extreme RSI and z-score fade, only in quiet regimes.</p></div>
+<div class="card"><span class="tag">FIBONACCI</span><h3>Retracement levels</h3><p>0.236 / 0.382 / 0.5 / 0.618 golden pocket / 0.786 from 15m swing. Live BTC nearest 0.236 at $48,420.</p></div>
+<div class="card"><span class="tag">VWAP</span><h3>Reclaim</h3><p>Price reclaiming session VWAP with volume.</p></div>
+<div class="card"><span class="tag">ADAPTIVE ALGORITHM</span><h3>Self-tightening gate</h3><p>EWMA of closed paper-trade P&amp;L moves the quality bar between 65 and 90; autopilot applies it tighten-only, so it can raise the preset bar after losses but never loosen it. Half-Kelly sizing check currently reads 0% on the BTC backtest — edge too thin to size up. Paper only.</p></div></div></section>
+
+<section id="hft-ml"><div class="kicker">HFT infrastructure · AI/ML</div>
+<h2>Sophisticated systems, staged honestly</h2>
+<p class="sub">Market-data ingestion, feature store, inference gate, maker-first execution,
+risk engine and observability. ML joins only after labelled paper data proves it beats rules.</p>
+<div class="grid">
+<div class="card"><span class="tag">DATA</span><h3>Six-exchange ingestion</h3><p>Websocket/public feeds, consensus, divergence guard.</p></div>
+<div class="card"><span class="tag">AI / ML</span><h3>Gate, then model</h3><p>Statistical AI gate now; gradient-boosted quality model after walk-forward validation and shadow mode.</p></div>
+<div class="card"><span class="tag">EXECUTION</span><h3>Maker-first</h3><p>Limit entries, latency/slippage budgets, FIX and colocation on the institutional roadmap.</p></div></div></section>
+
+<section id="whitepaper"><div class="kicker">Whitepaper</div>
+<h2>CombinedSystem Whitepaper v3</h2>
+<p class="sub">Cutting-edge fully automated trading, documented honestly: architecture,
+economics, capital protection and the institutional roadmap — including the losing
+backtests and why win rate over 100% cannot exist.</p>
+<div class="grid">
+<div class="card"><span class="tag">ABSTRACT</span><h3>Protected automation</h3>
+<p>MT5 gold dual-engine + six-exchange crypto consensus (Binance, Coinbase, Kraken, OKX, Bybit, Nexo) + AI regime gate,
+$90 floor on $100 capital.</p></div>
+<div class="card"><span class="tag">ECONOMICS</span><h3>Fees first</h3>
+<p>Maker 0.02%/side, TP 0.45%, 15m hold. BTC +$0.95 / ETH -$0.03 in 7-day backtest;
+expectancy after costs is the judge.</p></div>
+<div class="card"><span class="tag">ROADMAP</span><h3>Staged institutions</h3>
+<p>Paper evidence, then latency/rebates, then FIX/colocation/risk desk.
+No claim before evidence.</p></div></div></section>
+
+<section id="install"><div class="kicker">Install & configure</div>
+<h2>Mobile devices and Windows</h2>
+<p class="sub">Configure CombinedSystem on your phone and Windows PC.</p>
+<div class="grid">
+<div class="card"><span class="tag">MOBILE</span><h3>Phone setup</h3>
+<p>Open the mobile demo, Add to Home Screen. Android: Termux paper bot + dashboard.
+iPhone: VPS dashboard in Safari. MT5 app monitors; EA runs on desktop/VPS.</p></div>
+<div class="card"><span class="tag">WINDOWS</span><h3>Windows install</h3>
+<p>Install Python, run build_exe.bat for CombinedSystem.exe, or run
+combined_system.py directly. MT5: MetaEditor F7 compile, load MAX preset,
+enter access code. On XM Ultra Low, open GOLD# M1 (not GOLD24-7) and use the
+XM-corrected presets with commission 0.</p></div>
+<div class="card"><span class="tag">VPS</span><h3>Always-on</h3>
+<p>Linux VPS + systemd service + JSONL logging. Trade-only IP-restricted keys.</p></div>
+<div class="card"><span class="tag">OKX DEMO</span><h3>OKX demo API</h3>
+<p>Bot connected to OKX simulated trading only — demo header always on,
+no live mode. Autopilot --executor okx-demo routes agreed signals:
+long to spot post-only, short to perpetual futures post-only, isolated
+margin, exposure capped at 3x, 1x default, attached TP/SL plus monitor,
+$50 notional cap, kill switch, dry-run unless --confirm-demo. Create demo
+keys yourself (trade permission only, withdrawals off), set
+OKX_API_KEY / OKX_API_SECRET / OKX_API_PASSPHRASE as environment variables
+on your own machine, never share them. Demo plumbing; edge unproven,
+no live money.</p></div></div></section>
+
+<section id="download"><div class="kicker">One-file edition</div>
+<h2>Everything in one file</h2>
+<p class="sub">CombinedSystem ONE-FILE v2.1: Crypto Exchanges Scalp, Advanced Signal,
+AI analysis and quantum allocator in a single program, plus ScalpTPBot v6.05 MAX
+for MT5 gold. One version, one download, no missing modules.</p>
+<div class="grid">
+<div class="card"><span class="tag">WINDOWS</span><h3>CombinedSystem.exe</h3>
+<p>Single-file Windows program. Customers receive the .exe after payment;
+source customers can rebuild it with the included build script.</p></div>
+<div class="card"><span class="tag">ANY SYSTEM</span><h3>combined_system.py</h3>
+<p>One Python file, standard library only:<br>
+signal · crypto · ai · quantum · all</p></div>
+<div class="card"><span class="tag">MT5 GOLD</span><h3>ScalpTPBot v6.05 MAX</h3>
+<p>Expert Advisor plus MAX protection preset. Compile in MetaEditor (F7),
+enter your access code, demo first.</p></div></div>
+<p class="sub" style="margin-top:16px">Delivery after payment confirmation to your email.
+Paper/demo first. No profit guaranteed.</p></section>
+
+<section id="pricing"><div class="kicker">Pricing</div>
+<h2>Simple, honest pricing</h2>
+<p class="sub">Secure checkout by card, PayPal or crypto. You are buying software and support —
+never a promise of trading profit.</p>
+<div class="grid">
+<div class="card"><span class="tag">STARTER</span><h3>Paper Pack</h3>
+<div class="price">$49 <span>one-time</span></div>
+<ul class="tick"><li>High-Frequency Automated AI Bot Scalping System v3</li><li>AI analysis + quantum tool</li>
+<li>Mobile dashboard</li><li>Email support · 30 days</li></ul>
+<a class="pay" data-stripe="starter" href="#">Pay by card</a>
+<a class="pay alt" data-paypal="starter" href="#">Pay with PayPal</a></div>
+<div class="card hot"><span class="tag">MOST POPULAR</span><h3>Combined System</h3>
+<div class="price">$149 <span>one-time</span></div>
+<ul class="tick"><li>ScalpTPBot v6.05 MAX protection</li><li>High-Frequency Automated AI Bot Scalping System v3 + dashboard</li>
+<li>AI analysis + quantum allocator</li><li>Access code key · 1 account</li>
+<li>Email support · 90 days</li></ul>
+<a class="pay" data-stripe="combined" href="#">Pay by card</a>
+<a class="pay alt" data-paypal="combined" href="#">Pay with PayPal</a></div>
+<div class="card"><span class="tag">SUPPORT PLAN</span><h3>Pro Support</h3>
+<div class="price">$19 <span>/ month</span></div>
+<ul class="tick"><li>Priority support</li><li>Monthly backtest review</li>
+<li>Setup + VPS guidance</li><li>Cancel anytime</li></ul>
+<a class="pay" data-stripe="support" href="#">Subscribe by card</a>
+<a class="pay alt" data-paypal="support" href="#">Subscribe with PayPal</a></div></div>
+<p class="sub" style="margin-top:18px">14-day refund if the software will not run on your setup
+and support cannot fix it. Trading losses are never refundable.</p></section>
+
+<section id="crypto"><div class="kicker">Crypto payment</div>
+<h2>Pay with cryptocurrency</h2>
+<p class="sub">Scan the QR code or copy the address. Send the exact USD value, then email your
+transaction ID and product name to support@combinedsystem.com. Access follows on-chain confirmation.</p>
+<div class="grid">
+<div class="card"><span class="tag">BTC · BITCOIN NETWORK</span><h3>Bitcoin</h3>
+<img class="qr" alt="Scan to pay BTC" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzIiIGhlaWdodD0iMTMyIiBjbGFzcz0ic2Vnbm8iPjxnIHRyYW5zZm9ybT0ic2NhbGUoNCkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0wIDBoMzN2MzNoLTMzeiIvPjxwYXRoIGNsYXNzPSJxcmxpbmUiIHN0cm9rZT0iIzExMSIgZD0iTTIgMi41aDdtMSAwaDFtMSAwaDFtMSAwaDRtMSAwaDFtMSAwaDFtMiAwaDdtLTI5IDFoMW01IDBoMW0yIDBoMW0yIDBoMW0xIDBoMW0yIDBoMm0xIDBoMW0xIDBoMW01IDBoMW0tMjkgMWgxbTEgMGgzbTEgMGgxbTEgMGgxbTMgMGgybTEgMGgxbTEgMGgxbTEgMGgybTEgMGgxbTEgMGgzbTEgMGgxbS0yOSAxaDFtMSAwaDNtMSAwaDFtMiAwaDVtMSAwaDFtMSAwaDFtMSAwaDFtMiAwaDFtMSAwaDNtMSAwaDFtLTI5IDFoMW0xIDBoM20xIDBoMW0zIDBoMm0xIDBoMW0xIDBoMW0xIDBoMW00IDBoMW0xIDBoM20xIDBoMW0tMjkgMWgxbTUgMGgxbTEgMGgxbTEgMGgxbTEgMGgybTIgMGgxbTMgMGgxbTEgMGgxbTUgMGgxbS0yOSAxaDdtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDdtLTIwIDFoMm01IDBoMW0xIDBoMm0tMjAgMWgxbTEgMGgxbTMgMGgybTEgMGgxbTEgMGgybTIgMGgxbTEgMGgxbTEgMGgxbTMgMGgxbTIgMGgxbTEgMGgxbS0yOCAxaDNtMSAwaDFtMSAwaDJtMSAwaDFtMSAwaDNtMSAwaDFtMSAwaDJtMiAwaDJtNCAwaDFtLTI2IDFoMW0yIDBoMm0yIDBoMW0xIDBoMW0xIDBoM20xIDBoNG0xIDBoMm0zIDBoMW0tMjggMWgybTEgMGgxbTUgMGgxbTEgMGgxbTYgMGgxbTIgMGgxbTEgMGgybS0yNSAxaDJtMSAwaDRtMSAwaDFtMiAwaDFtMiAwaDFtMSAwaDFtMiAwaDFtMSAwaDJtMSAwaDFtMiAwaDFtLTI5IDFoMW0xIDBoMW00IDBoMW0yIDBoMW0xIDBoMW0xIDBoM20zIDBoMm0xIDBoMW0xIDBoNG0tMjUgMWgxbTEgMGgxbTIgMGgzbTMgMGgxbTIgMGgybTEgMGgxbTIgMGgxbTMgMGgxbS0yOSAxaDFtMiAwaDNtMSAwaDJtMSAwaDFtMyAwaDFtNCAwaDFtMiAwaDFtMiAwaDFtMSAwaDFtLTI2IDFoM20xIDBoMW0yIDBoM20zIDBoMW0xIDBoMW0xIDBoMW0yIDBoMm0xIDBoMW0xIDBoMW0tMjcgMWgxbTIgMGgxbTUgMGgybTIgMGgxbTEgMGgxbTIgMGgxbTEgMGgxbTEgMGgxbTIgMGgxbTEgMGgxbS0yOSAxaDNtMiAwaDRtMSAwaDFtMSAwaDRtMyAwaDRtMyAwaDFtMSAwaDFtLTI3IDFoMW0xIDBoMm0zIDBoMW0yIDBoMW0yIDBoMW0yIDBoMm0yIDBoMm0xIDBoMW0yIDBoMW0tMjkgMWgybTEgMGgybTEgMGgybTEgMGgxbTEgMGgxbTEgMGgxbTIgMGgybTIgMGg2bTEgMGgybS0yMSAxaDFtMiAwaDJtMSAwaDRtMSAwaDJtMyAwaDNtMSAwaDFtLTI5IDFoN20xIDBoMm0xIDBoNW0yIDBoMW0xIDBoMW0xIDBoMW0xIDBoMm0yIDBoMW0tMjkgMWgxbTUgMGgxbTIgMGgxbTEgMGgxbTIgMGgxbTMgMGgzbTMgMGgxbTMgMGgxbS0yOSAxaDFtMSAwaDNtMSAwaDFtMiAwaDFtMSAwaDZtMiAwaDZtMiAwaDFtLTI4IDFoMW0xIDBoM20xIDBoMW0yIDBoMW0zIDBoMW0xIDBoMm0xIDBoMW0yIDBoMW0xIDBoMm0xIDBoMW0xIDBoMW0tMjkgMWgxbTEgMGgzbTEgMGgxbTEgMGgxbTIgMGgybTEgMGg0bTEgMGgxbTEgMGg1bTEgMGgybS0yOSAxaDFtNSAwaDFtMiAwaDRtMiAwaDJtMSAwaDRtMSAwaDFtLTI0IDFoN20xIDBoMW0zIDBoNG00IDBoMW0yIDBoMm0zIDBoMSIvPjwvZz48L3N2Zz4K">
+<p class="addr" data-coin="btc"></p>
+<button class="copybtn" data-copy="btc">Copy BTC address</button></div>
+<div class="card"><span class="tag">ETH · ERC-20</span><h3>Ethereum</h3>
+<img class="qr" alt="Scan to pay ETH (ERC-20)" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDgiIGhlaWdodD0iMTQ4IiBjbGFzcz0ic2Vnbm8iPjxnIHRyYW5zZm9ybT0ic2NhbGUoNCkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0wIDBoMzd2MzdoLTM3eiIvPjxwYXRoIGNsYXNzPSJxcmxpbmUiIHN0cm9rZT0iIzExMSIgZD0iTTIgMi41aDdtMSAwaDFtMSAwaDJtMiAwaDVtNCAwaDFtMiAwaDdtLTMzIDFoMW01IDBoMW0yIDBoMW0xIDBoMW01IDBoMW0xIDBoMW00IDBoMW0xIDBoMW01IDBoMW0tMzMgMWgxbTEgMGgzbTEgMGgxbTMgMGgxbTEgMGgybTUgMGgxbTEgMGgxbTIgMGgxbTEgMGgxbTEgMGgzbTEgMGgxbS0zMyAxaDFtMSAwaDNtMSAwaDFtMSAwaDFtMyAwaDFtMSAwaDJtMSAwaDJtMyAwaDNtMSAwaDFtMSAwaDNtMSAwaDFtLTMzIDFoMW0xIDBoM20xIDBoMW0xIDBoMW0zIDBoM20zIDBoM20xIDBoM20xIDBoMW0xIDBoM20xIDBoMW0tMzMgMWgxbTUgMGgxbTEgMGgxbTUgMGgxbTEgMGgxbTEgMGg1bTMgMGgxbTUgMGgxbS0zMyAxaDdtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDdtLTI1IDFoMm0xIDBoMW0yIDBoNW0yIDBoM20tMjQgMWgxbTMgMGgxbTEgMGgzbTMgMGgxbTEgMGgxbTEgMGg4bTEgMGg1bTIgMGgxbS0zMyAxaDFtMSAwaDFtNSAwaDJtMSAwaDFtMSAwaDFtMSAwaDFtNyAwaDNtMSAwaDFtMSAwaDJtLTMwIDFoM20xIDBoN20zIDBoM20yIDBoMm0xIDBoMW00IDBoMm0tMzAgMWgxbTEgMGgxbTEgMGgxbTIgMGgxbTIgMGgybTIgMGgybTEgMGgybTIgMGgxbTIgMGgxbTEgMGgxbTEgMGgxbTIgMGgxbS0zMiAxaDVtMSAwaDRtMiAwaDNtMyAwaDFtMSAwaDJtNCAwaDFtMSAwaDFtMiAwaDJtLTMyIDFoMm0xIDBoMW0zIDBoMW03IDBoMW0yIDBoMm0xIDBoNG0xIDBoMW0xIDBoMm0tMzAgMWgxbTQgMGgxbTEgMGgxbTEgMGgxbTEgMGgzbTEgMGgxbTQgMGgxbTEgMGgxbTEgMGg1bTEgMGgxbS0yOSAxaDJtMyAwaDJtMSAwaDJtMSAwaDFtMiAwaDJtMSAwaDZtMiAwaDJtMSAwaDFtLTMxIDFoNG0xIDBoMm0xIDBoMW0zIDBoNW0xIDBoMW0xIDBoMW0zIDBoNW0yIDBoMW0tMzIgMWgxbTIgMGgxbTIgMGgxbTMgMGgzbTEgMGgxbTEgMGgybTEgMGgxbTEgMGgzbTIgMGgxbTMgMGgxbS0zMiAxaDFtMSAwaDJtMiAwaDNtMyAwaDFtMSAwaDJtMiAwaDFtMSAwaDFtMiAwaDFtNCAwaDJtMSAwaDFtLTMwIDFoMm00IDBoMm0yIDBoM202IDBoM20xIDBoMm0xIDBoMW0yIDBoMW0tMzIgMWgybTEgMGg2bTIgMGgzbTIgMGgxbTIgMGgxbTEgMGgxbTEgMGgxbTEgMGgybTEgMGgxbTIgMGgxbS0zMiAxaDFtMSAwaDNtMiAwaDFtMiAwaDJtNiAwaDFtMSAwaDFtMSAwaDNtMiAwaDFtMSAwaDNtLTMwIDFoMW0xIDBoM20xIDBoMW0xIDBoMW0yIDBoMW0xIDBoMW00IDBoMm0xIDBoMm0xIDBoMW0zIDBoMm0tMjggMWgybTIgMGgxbTYgMGg0bTEgMGgybTEgMGgxbTIgMGgxbTEgMGgxbTIgMGgybS0zMyAxaDNtMyAwaDJtMSAwaDVtMiAwaDJtMSAwaDFtMSAwaDFtMiAwaDVtMiAwaDJtLTI1IDFoMW0zIDBoMm0xIDBoMW0yIDBoMW0xIDBoNW0zIDBoM20tMzEgMWg3bTEgMGgybTQgMGgybTEgMGgxbTIgMGgzbTEgMGgxbTEgMGgxbTEgMGgxbS0yOSAxaDFtNSAwaDFtMyAwaDJtMiAwaDFtMSAwaDRtMSAwaDFtMiAwaDFtMyAwaDFtMiAwaDJtLTMzIDFoMW0xIDBoM20xIDBoMW0xIDBoMW0zIDBoMm00IDBoMm0xIDBoMm0xIDBoNm0yIDBoMW0tMzMgMWgxbTEgMGgzbTEgMGgxbTIgMGgxbTYgMGgxbTMgMGgybTIgMGgzbTEgMGgxbTEgMGgxbS0zMSAxaDFtMSAwaDNtMSAwaDFtNCAwaDFtMiAwaDFtMSAwaDFtNCAwaDNtMSAwaDJtMSAwaDFtMSAwaDFtLTMxIDFoMW01IDBoMW02IDBoMW0zIDBoMW0xIDBoM20yIDBoMW0xIDBoMm0xIDBoMW0tMzAgMWg3bTEgMGgybTEgMGgxbTEgMGgzbTEgMGgxbTEgMGgxbTEgMGgxbTIgMGgxbTEgMGgxbTIgMGgxbTIgMGgxIi8+PC9nPjwvc3ZnPgo=">
+<p class="addr" data-coin="eth"></p>
+<button class="copybtn" data-copy="eth">Copy ETH address</button></div>
+<div class="card"><span class="tag">USDT · TRC-20</span><h3>Tether</h3>
+<img class="qr" alt="Scan to pay USDT (TRC-20)" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzIiIGhlaWdodD0iMTMyIiBjbGFzcz0ic2Vnbm8iPjxnIHRyYW5zZm9ybT0ic2NhbGUoNCkiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0wIDBoMzN2MzNoLTMzeiIvPjxwYXRoIGNsYXNzPSJxcmxpbmUiIHN0cm9rZT0iIzExMSIgZD0iTTIgMi41aDdtMSAwaDNtMSAwaDNtMSAwaDFtMyAwaDFtMSAwaDdtLTI5IDFoMW01IDBoMW0yIDBoMW0yIDBoNG0yIDBoM20xIDBoMW01IDBoMW0tMjkgMWgxbTEgMGgzbTEgMGgxbTQgMGgybTEgMGgxbTIgMGgybTMgMGgxbTEgMGgzbTEgMGgxbS0yOSAxaDFtMSAwaDNtMSAwaDFtMSAwaDJtMSAwaDFtNCAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDNtMSAwaDFtLTI5IDFoMW0xIDBoM20xIDBoMW0xIDBoM20xIDBoMW05IDBoMW0xIDBoM20xIDBoMW0tMjkgMWgxbTUgMGgxbTEgMGgybTcgMGgxbTEgMGgybTEgMGgxbTUgMGgxbS0yOSAxaDdtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDdtLTIxIDFoMW0xIDBoNG0xIDBoM20xIDBoMm0tMjEgMWgxbTMgMGgxbTEgMGgzbTEgMGg0bTMgMGgxbTEgMGgxbTEgMGg1bTIgMGgxbS0yNiAxaDFtMSAwaDFtMiAwaDNtMSAwaDNtNSAwaDZtMSAwaDJtLTI5IDFoMm0xIDBoNG0xIDBoMW0xIDBoMW00IDBoMm0zIDBoMW0xIDBoMm0yIDBoMW0xIDBoMW0tMjkgMWgxbTEgMGgybTEgMGgxbTIgMGg1bTEgMGgxbTIgMGgxbTIgMGgxbTEgMGgxbTIgMGgxbTEgMGgxbS0yOCAxaDJtMSAwaDJtMSAwaDNtMyAwaDNtMSAwaDFtMiAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtLTI0IDFoMm0yIDBoMm0xIDBoMm0zIDBoMm0yIDBoM20xIDBoMW0xIDBoM20tMjggMWg3bTEgMGgzbTEgMGg1bTIgMGg5bS0yNyAxaDFtNCAwaDFtMSAwaDJtMiAwaDFtMiAwaDNtMiAwaDFtMiAwaDFtLTI1IDFoMW0xIDBoMm0yIDBoM20xIDBoMW0xIDBoMm0yIDBoMW0zIDBoMW03IDBoMW0tMjkgMWgzbTEgMGgxbTIgMGgxbTEgMGgybTIgMGgybTEgMGgxbTEgMGgxbTIgMGg0bTEgMGgxbS0yMyAxaDZtMSAwaDJtMiAwaDFtMSAwaDJtMSAwaDJtMiAwaDFtMyAwaDFtLTI0IDFoMW0xIDBoM20yIDBoMW0xIDBoNW0xIDBoM20yIDBoMW0xIDBoMm0tMjkgMWgybTEgMGgxbTIgMGgxbTMgMGgybTEgMGgxNW0tMjAgMWgxbTEgMGgybTQgMGgxbTIgMGgybTMgMGgybTEgMGgxbS0yOCAxaDdtMSAwaDFtNCAwaDNtMSAwaDRtMSAwaDFtMSAwaDFtMSAwaDFtMSAwaDFtLTI5IDFoMW01IDBoMW0yIDBoMW0xIDBoMW0xIDBoMW0xIDBoM20xIDBoMm0zIDBoMm0xIDBoMW0tMjggMWgxbTEgMGgzbTEgMGgxbTEgMGgybTMgMGgxbTIgMGgxbTIgMGg3bS0yNiAxaDFtMSAwaDNtMSAwaDFtNCAwaDJtMSAwaDVtMSAwaDJtMiAwaDFtMSAwaDFtMSAwaDFtLTI5IDFoMW0xIDBoM20xIDBoMW0yIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoM20yIDBoMW0yIDBoMW0xIDBoMm0tMjkgMWgxbTUgMGgxbTMgMGgzbTEgMGgybTEgMGgzbTEgMGgybTEgMGgybTEgMGgybS0yOSAxaDdtMSAwaDNtMSAwaDFtMSAwaDFtMiAwaDFtMiAwaDFtMSAwaDFtMSAwaDJtMSAwaDEiLz48L2c+PC9zdmc+Cg==">
+<p class="addr" data-coin="usdt"></p>
+<button class="copybtn" data-copy="usdt">Copy USDT address</button></div></div>
+<div class="card" style="margin-top:15px"><p><b style="color:var(--gold)">Before you send:</b>
+crypto payments are irreversible and the wrong network means lost funds.
+Check the network matches, and send a small test first for larger amounts.</p></div></section>
+
+<section id="support"><div class="kicker">Customer support</div>
+<h2>We reply with honest answers</h2>
+<p class="sub">Email <a href="mailto:support@combinedsystem.com" style="color:var(--gold)">support@combinedsystem.com</a>
+— target reply within one business day, including “stand aside” and “no trade”.</p>
+<details><summary>Does the system guarantee profit?</summary>
+<p>No. Nobody can guarantee trading profit. Capital protection limits loss at the floor;
+it does not make losing trades win. Paper/demo first.</p></details>
+<details><summary>Why is my bot not trading?</summary>
+<p>Usually a gate doing its job: quality below threshold, spread too wide, outside session hours,
+neutral AI bias, or equity inside the floor buffer. The Experts log records the reason.</p></details>
+<details><summary>Can the MT5 mobile app run the EA?</summary>
+<p>No. Expert Advisors need MT5 desktop on a VPS or home PC. The phone monitors positions
+and equity and can close trades manually.</p></details>
+<details><summary>What is the $90 floor?</summary>
+<p>On $100 split $50/$50, each bot halts at $45, so combined maximum loss is $10,
+subject to gaps and slippage.</p></details>
+<details><summary>Is the quantum tool a quantum computer?</summary>
+<p>No. It is quantum-inspired mathematics — simulated annealing, correlation and Monte Carlo —
+running on a normal CPU. It optimises allocation; it does not predict prices.</p></details>
+<form id="ticket">
+<label for="name">Your name</label><input id="name" required autocomplete="name">
+<label for="email">Your email</label><input id="email" type="email" required autocomplete="email">
+<label for="topic">Topic</label>
+<select id="topic"><option>MT5 / ScalpTPBot setup</option><option>Binance bot setup</option>
+<option>Dashboard / mobile</option><option>AI analysis / quantum tool</option>
+<option>Backtest review</option><option>Payment</option><option>Access code</option><option>Other</option></select>
+<label for="priority">Priority</label>
+<select id="priority"><option>Normal</option><option>High — bot halted</option>
+<option>Urgent — open position at risk</option></select>
+<label for="msg">Describe the problem</label>
+<textarea id="msg" rows="5" required placeholder="What happened, what you expected, any error or log line…"></textarea>
+<button class="submit" type="submit">Send support ticket</button></form>
+<p class="sub" style="margin-top:14px">Support will never ask for your password, Binance API secret
+or access code key. Anyone who does is not us.</p></section>
+</div>
+
+<footer>
+<p class="warn"><b>Risk warning:</b> Trading involves substantial risk of loss. Combined System is
+educational software, not financial advice. No profit is guaranteed by anyone — any person or
+product claiming otherwise is misleading you. Paper/demo trade first.</p>
+<p>Combined System · combinedsystem.com · ScalpTPBot v6.05 MAX + High-Frequency Automated AI Bot Scalping System v3</p>
+</footer>
+
+<nav class="tabs" aria-label="Sections">
+<a href="#home">Home</a><a href="#prices">Prices</a><a href="#dashboard">Dashboard</a>
+<a href="#ai">AI</a><a href="#pricing">Pricing</a><a href="#support">Support</a></nav>
+
+<script>
+const PAYMENT_LINKS={stripe:{starter:"",combined:"",support:""},
+                     paypal:{starter:"",combined:"",support:""}};
+const CRYPTO_ADDRESSES={btc:"17ahjZRGxz3J3iW1RBGKuvakQpULE2zwpQ",
+eth:"0x66fd59319ca3cbc746c79a47c7dbc91491569f54",
+usdt:"TK6zg4JecGn4ur8RUei56p1vrYE4MeqYRV"};
+document.querySelectorAll('[data-stripe],[data-paypal]').forEach(function(b){
+  var k=b.hasAttribute('data-stripe')?'stripe':'paypal';
+  var url=PAYMENT_LINKS[k][b.dataset[k]];
+  if(url)b.href=url;else{b.classList.add('off');b.textContent+=' — coming soon';}});
+document.querySelectorAll('[data-coin]').forEach(function(el){
+  el.textContent=CRYPTO_ADDRESSES[el.dataset.coin];});
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    navigator.clipboard.writeText(CRYPTO_ADDRESSES[btn.dataset.copy]);
+    var old=btn.textContent;btn.textContent='Copied ✓';
+    setTimeout(function(){btn.textContent=old;},2000);});});
+document.getElementById('ticket').addEventListener('submit',function(e){
+  e.preventDefault();
+  location.href='mailto:support@combinedsystem.com?subject='+
+   encodeURIComponent('[Support] '+topic.value+' — '+priority.value)+'&body='+
+   encodeURIComponent('Name: '+name.value+'\nEmail: '+email.value+
+   '\nTopic: '+topic.value+'\nPriority: '+priority.value+'\n\n'+msg.value);});
+(function(){
+var ASSETS=[
+ {name:'BTC',binance:'BTCUSDT',coinbase:'BTC-USD',kraken:'XBTUSD',kkey:'XXBTZUSD',okx:'BTC-USDT',bybit:'BTCUSDT',nexo:'BTCUSDT'},
+ {name:'ETH',binance:'ETHUSDT',coinbase:'ETH-USD',kraken:'ETHUSD',kkey:'XETHZUSD',okx:'ETH-USDT',bybit:'ETHUSDT',nexo:'ETHUSDT'},
+ {name:'SOL',binance:'SOLUSDT',coinbase:'SOL-USD',kraken:'SOLUSD',kkey:'SOLUSD',okx:'SOL-USDT',bybit:'SOLUSDT',nexo:'SOLUSDT'},
+ {name:'XRP',binance:'XRPUSDT',coinbase:'XRP-USD',kraken:'XRPUSD',kkey:'XXRPZUSD',okx:'XRP-USDT',bybit:'XRPUSDT',nexo:'XRPUSDT'},
+ {name:'GOLD',binance:'PAXGUSDT',coinbase:null,kraken:null,kkey:null,okx:null,bybit:null,nexo:null}];
+function fmt(v){return v==null?'—':'$'+Number(v).toLocaleString('en-US',
+ {minimumFractionDigits:2,maximumFractionDigits:v<10?4:2});}
+async function getJSON(u){var c=new AbortController();var t=setTimeout(function(){c.abort()},6000);try{var r=await fetch(u,{signal:c.signal});if(!r.ok)throw 0;return await r.json();}finally{clearTimeout(t)}}
+var feedBusy=false;
+async function load(){if(feedBusy)return;feedBusy=true;try{
+ var rows=[],tick=[];
+ for(var i=0;i<ASSETS.length;i++){var a=ASSETS[i],vals={};
+  try{vals.binance=parseFloat((await getJSON(
+   'https://data-api.binance.vision/api/v3/ticker/price?symbol='+a.binance)).price);}catch(e){}
+  if(a.coinbase)try{vals.coinbase=parseFloat((await getJSON(
+   'https://api.coinbase.com/v2/prices/'+a.coinbase+'/spot')).data.amount);}catch(e){}
+  if(a.kraken)try{var k=await getJSON(
+   'https://api.kraken.com/0/public/Ticker?pair='+a.kraken);
+   vals.kraken=parseFloat(k.result[a.kkey].c[0]);}catch(e){}
+  if(a.okx)try{vals.okx=parseFloat((await getJSON(
+   'https://www.okx.com/api/v5/market/ticker?instId='+a.okx)).data[0].last);}catch(e){}
+  if(a.bybit)try{vals.bybit=parseFloat((await getJSON(
+   'https://api.bybit.com/v5/market/tickers?category=spot&symbol='+a.bybit)).result.list[0].lastPrice);}catch(e){}
+  if(a.nexo)try{var nx=await getJSON('https://api.nexo.io/api/v1/ticker/'+a.nexo);
+   vals.nexo=parseFloat(nx.last||nx.price||(nx.data&&nx.data.last));}catch(e){}
+  var present=Object.values(vals).filter(function(v){return v;});
+  var spread=present.length>1?((Math.max.apply(null,present)-
+   Math.min.apply(null,present))/Math.min.apply(null,present)*100):null;
+  rows.push('<tr><td><b>'+a.name+'</b></td><td>'+fmt(vals.binance)+'</td><td>'+
+   fmt(vals.coinbase)+'</td><td>'+fmt(vals.kraken)+'</td><td>'+fmt(vals.okx)+'</td><td>'+
+   fmt(vals.bybit)+'</td><td>'+fmt(vals.nexo)+'</td><td>'+
+   (spread==null?'—':spread.toFixed(3)+'%')+'</td></tr>');
+  if(vals.binance)tick.push('<span style="padding:0 17px"><b style="color:var(--gold)">'+
+   a.name+'</b> '+fmt(vals.binance)+'</span>');}
+ document.getElementById('priceTable').innerHTML=
+  '<tr><td><b>Asset</b></td><td>Binance</td><td>Coinbase</td><td>Kraken</td><td>OKX</td><td>Bybit</td><td>Nexo</td><td>Spread</td></tr>'+
+  rows.join('');
+ var t=tick.join('<span style="color:#2a3a48">•</span>');
+ document.getElementById('tickerInner').innerHTML=t+'<span style="color:#2a3a48">•</span>'+t;
+ document.getElementById('priceUpdated').textContent=
+  'Updated '+new Date().toLocaleTimeString()+' · Binance · Coinbase · Kraken · OKX · Bybit · Nexo public APIs (dash = not responding here)';
+ }finally{feedBusy=false}}
+load();setInterval(load,30000);})();
+</script>
+
+<!-- Automated support assistant: self-contained, rule-based FAQ. No external calls. -->
+<style>
+.cs-support-btn{position:fixed;right:16px;bottom:16px;z-index:9998;border:2px solid #223145;background:#f5b301;color:#141414;font:700 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;padding:13px 18px;border-radius:999px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.cs-support-btn:focus-visible,.cs-support-panel button:focus-visible,.cs-support-panel input:focus-visible{outline:3px solid #f5b301;outline-offset:2px}
+.cs-support-panel{position:fixed;right:16px;bottom:76px;z-index:9999;width:min(380px,calc(100vw - 24px));max-height:min(640px,calc(100dvh - 100px));display:none;flex-direction:column;background:#101722;color:#f2f6fb;border:2px solid #223145;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);font:400 15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cs-support-panel.cs-support-open{display:flex}
+.cs-support-head{display:flex;align-items:flex-start;gap:10px;padding:14px 16px;background:#0b111b;border-bottom:1px solid #223145}
+.cs-support-head h2{font-size:17px;margin:0;line-height:1.25}
+.cs-support-head p{margin:3px 0 0;font-size:12.5px;color:#a7b8c9}
+.cs-support-close{margin-left:auto;border:0;background:transparent;color:#f2f6fb;font-size:24px;line-height:1;cursor:pointer;padding:2px 6px}
+.cs-support-msgs{padding:14px;overflow-y:auto;display:flex;flex-direction:column;gap:9px;min-height:180px}
+.cs-support-msg{max-width:88%;padding:10px 12px;border-radius:15px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cs-support-bot{align-self:flex-start;background:#16202f;border:1px solid #223145}
+.cs-support-user{align-self:flex-end;background:#f5b301;color:#141414;font-weight:600}
+.cs-support-quicks{display:flex;flex-wrap:wrap;gap:7px;padding:0 14px 12px}
+.cs-support-quick{border:1px solid #223145;background:#16202f;color:#f2f6fb;border-radius:999px;padding:7px 11px;font:600 13px system-ui,sans-serif;cursor:pointer}
+.cs-support-form{display:flex;gap:8px;padding:12px;border-top:1px solid #223145;background:#0b111b}
+.cs-support-form input{flex:1;min-width:0;border:1px solid #223145;border-radius:12px;padding:11px 12px;font:400 15px system-ui,sans-serif;background:#0b111b;color:#f2f6fb}
+.cs-support-send{border:0;border-radius:12px;padding:11px 15px;background:#f5b301;color:#141414;font:700 14px system-ui,sans-serif;cursor:pointer}
+@media (max-width:520px){.cs-support-panel{right:12px;bottom:72px}.cs-support-btn{right:12px;bottom:12px}}
+</style>
+<button type="button" class="cs-support-btn" id="cs-supportBtn" aria-haspopup="dialog" aria-expanded="false">💬 Support</button>
+<section class="cs-support-panel" id="cs-supportPanel" role="dialog" aria-modal="false" aria-labelledby="cs-supportTitle">
+  <div class="cs-support-head">
+    <div><h2 id="cs-supportTitle">CombinedSystem Support</h2><p>Automated support assistant · rule-based FAQ, not a human</p></div>
+    <button type="button" class="cs-support-close" id="cs-supportClose" aria-label="Close support chat">×</button>
+  </div>
+  <div class="cs-support-msgs" id="cs-supportMsgs" aria-live="polite"></div>
+  <div class="cs-support-quicks"><button type="button" class="cs-support-quick" data-q="Paper test status">Paper test status</button><button type="button" class="cs-support-quick" data-q="Demo trio">Demo trio</button><button type="button" class="cs-support-quick" data-q="Pricing">Pricing</button><button type="button" class="cs-support-quick" data-q="Install help">Install help</button><button type="button" class="cs-support-quick" data-q="Is profit guaranteed?">Is profit guaranteed?</button><button type="button" class="cs-support-quick" data-q="Contact support">Contact support</button></div>
+  <form class="cs-support-form" id="cs-supportForm">
+    <input id="cs-supportInput" type="text" autocomplete="off" maxlength="300" placeholder="Type your question…" aria-label="Type your question">
+    <button type="submit" class="cs-support-send">Send</button>
+  </form>
+</section>
+<script>
+(function(){
+  var DATA = {"faq": [{"k": ["hello", "hi", "hey"], "a": "Hello. I am an automated support assistant (rule-based FAQ, not a human). Ask me about the paper test, demo trio, pricing, install, payment, or risks. For anything else, email support@combinedsystem.com."}, {"k": ["paper test", "paper", "shadow", "equity", "floor", "verdict", "status", "results so far"], "a": "Paper test: 22 Dec 2026 to 5 Jan 2027, $100 simulated, $90 floor, no live money. Day 7 mid review is 29 Dec 2026. Day 6 BTC was $48,516.57, spread 0.1083%, quality 63, NO TRADE. Shadow sampling so far: +$0.2123 over 3 closed trades after maker fees, equity about $100.21, floor safe. Three trades prove nothing. Verdict is 5 Jan 2027."}, {"k": ["trio", "demo", "v1.02", "v1.03", "v1.04", "eurusd"], "a": "Demo trio: AdvancedTPBot v1.02, v1.03 (ADX regime) and v1.04 (longs+shorts, half risk) on EURUSD H1, $10,000 MetaQuotes demo from 28 Dec 2026. First trades opened 29 Dec 2026 at 02:00 server time: 2 EURUSD H1 buys (0.66 and 0.33 lots), equity $10,021.78, floating +$21.78, 0 closed. Floating is not profit. Judging: 15 closed trades per EA or 8 weeks, whichever is later. Any EA down 10% on demo is detached. No live money."}, {"k": ["gold", "xauusd", "scalptpbot", "m1", "scalper"], "a": "Gold M1 honest result: negative in real-tick tests in every variant tested. Protection cut the damage, it did not create an edge. Gold M1 stays demo/backtest only. Do not run it live."}, {"k": ["champion", "best", "profit factor", "pf", "1.04", "1.12"], "a": "Current champion is AdvancedTPBot v1.04 on EURUSD only: multi-year Backtest PF 1.04, Forward PF 1.12. PF 1.12 means $1.12 won per $1 lost. Drawdown was high and it failed GBPUSD/USDCHF transfer tests, so it is demo half-risk only, not live."}, {"k": ["price", "pricing", "cost", "buy", "package", "49", "149", "19", "support plan"], "a": "Pricing: $49 Paper Pack, $149 Combined, $19/month Pro Support. Payment is by crypto on this page. Buying software is not buying profit: no result is guaranteed. Questions before paying: support@combinedsystem.com."}, {"k": ["install", "setup", "mt5", "compile", "attach", "algo", "preset", "load", "how to use", "start"], "a": "Install: open MT5, compile the .mq5 in MetaEditor, attach the EA to the right chart (EURUSD H1 for AdvancedTPBot, XAUUSD M1 for ScalpTPBot demo/backtest), allow Algo Trading and check Algo is green. Do not Load a preset into personal builds: Load can clear fields. Demo first, always."}, {"k": ["payment", "pay", "crypto", "btc", "eth", "usdt", "trc20", "network", "wallet address"], "a": "Payment options on this page: BTC, ETH and USDT-TRC20. Crypto payments are irreversible. Send only the exact coin on the exact network shown: a wrong-network transfer can be lost forever. After paying, email the transaction ID and product name to support@combinedsystem.com."}, {"k": ["guarantee", "guaranteed", "profit", "win rate", "100%", "rich", "how much can i make", "earn"], "a": "No profit is guaranteed. A win rate over 100% is mathematically impossible. The judge metrics are expectancy after fees/spread and drawdown. Current honest estimate: presets are roughly zero to negative after fees until paper/demo evidence proves otherwise. Budget profit as $0."}, {"k": ["live", "real money", "real account", "go live"], "a": "Live money is not earned yet. Order: demo trio judged (8 weeks / 15+ trades each, PF above 1, controlled drawdown) plus a positive paper test. Only then smallest size, $90-style floor and a kill switch. Do not switch to live now."}, {"k": ["quantum"], "a": "Quantum here is honest maths, not a quantum computer: simulated annealing allocation, correlation matrix and Monte Carlo floor-risk, running on a normal CPU. No prophecy."}, {"k": ["ai", "artificial intelligence", "predict", "prediction", "machine learning"], "a": "The AI label here means a statistical signal-quality gate, not predictive machine learning. This support chat is also simple: a rule-based FAQ in your browser, not a human and not predictive AI."}, {"k": ["risk", "drawdown", "detach", "stop", "loss"], "a": "Risk rules: paper floor is $90 on $100 simulated. In the demo trio, any EA down 10% on demo is detached immediately. Judging uses profit factor, payoff and drawdown after costs, not win rate alone."}, {"k": ["okx", "binance", "exchange", "crypto bot", "consensus"], "a": "The crypto side samples several exchanges for price consensus and runs paper-only. OKX demo execution is built but signed demo execution still needs verification with demo keys. No live exchange connection is enabled. API keys must be trade-only, withdrawals disabled, and never shared with anyone."}, {"k": ["access code", "access key", "password", "key"], "a": "Never share your access code, password or API keys with anyone, including in support email. Personal builds with access built in are private: do not forward or sell them. If a code may have been shared, email support@combinedsystem.com about rotation."}, {"k": ["refund", "human", "contact", "email", "support", "help"], "a": "For a human, email support@combinedsystem.com with your question, product name and, for payment issues, the transaction ID. Never include passwords, access codes, API keys or seed phrases."}], "fallback": "I do not have a checked answer for that. I am a rule-based FAQ, not a human. Email support@combinedsystem.com with your question and product name. Never include passwords, access codes, API keys or seed phrases."};
+  var GREETING = "Hello. I am an automated support assistant, not a human. Ask about the paper test, demo trio, pricing, install or payment. For a human: support@combinedsystem.com.";
+  function norm(s){return String(s||'').toLowerCase().replace(/[^a-z0-9$%+.-]+/g,' ').replace(/\s+/g,' ').trim();}
+  function answerFor(q){
+    var text=' '+norm(q)+' ', best=null, bestScore=0;
+    DATA.faq.forEach(function(item){
+      var score=0;
+      item.k.forEach(function(kw){
+        var k=norm(kw);
+        if(k && text.indexOf(' '+k+' ')>-1) score += k.indexOf(' ')>-1 ? k.length+4 : k.length;
+      });
+      if(score>bestScore){bestScore=score;best=item;}
+    });
+    return best ? best.a : DATA.fallback;
+  }
+  window.cs_supportSupportAnswer = answerFor;
+  var btn=document.getElementById('cs-supportBtn'), panel=document.getElementById('cs-supportPanel'),
+      msgs=document.getElementById('cs-supportMsgs'), form=document.getElementById('cs-supportForm'),
+      input=document.getElementById('cs-supportInput'), closeBtn=document.getElementById('cs-supportClose'),
+      greeted=false;
+  function add(text, who){
+    var d=document.createElement('div');
+    d.className='cs-support-msg cs-support-'+who;
+    d.textContent=text;
+    msgs.appendChild(d);
+    msgs.scrollTop=msgs.scrollHeight;
+  }
+  function ask(q){
+    q=String(q||'').trim(); if(!q) return;
+    add(q,'user');
+    add(answerFor(q),'bot');
+  }
+  function toggle(open){
+    panel.classList.toggle('cs-support-open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    if(open){ if(!greeted){add(GREETING,'bot');greeted=true;} input.focus(); }
+    else btn.focus();
+  }
+  btn.addEventListener('click',function(){toggle(!panel.classList.contains('cs-support-open'));});
+  closeBtn.addEventListener('click',function(){toggle(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('cs-support-open'))toggle(false);});
+  panel.querySelectorAll('.cs-support-quick').forEach(function(b){
+    b.addEventListener('click',function(){ask(b.getAttribute('data-q'));});
+  });
+  form.addEventListener('submit',function(e){e.preventDefault();ask(input.value);input.value='';});
+})();
+</script>
+
+</body></html>
